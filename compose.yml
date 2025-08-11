@@ -1,0 +1,7 @@
+services:
+  markitdown-api:
+    build:
+      context: ./app
+      dockerfile: Dockerfile
+    image: markitdown-api:latest
+    container_name: markitdown
